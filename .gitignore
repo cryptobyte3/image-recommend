@@ -12,5 +12,5 @@ logs
 results
 
 npm-debug.log
+config.bat
 node_modules
-public/libs
